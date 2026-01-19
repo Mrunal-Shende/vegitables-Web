@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshMart - Fresh & Fun Groceries</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <h1>FreshMart 🌿</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#vegetables">Vegetables</a></li>
+                    <li><a href="#fruits">Fruits</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="search">
+                <input type="text" placeholder="Search for fresh goodies...">
+                <button>🔍</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h2>Fresh Picks Delivered in 10 Minutes! 🚀</h2>
+        <p>Explore our vibrant range of organic fruits & veggies with Blinkit-speed delivery.</p>
+        <button class="cta-button">Start Shopping</button>
+    </section>
+
+    <section class="promo-banner">
+        <h3>Flash Sale! 20% Off All Veggies 🌱</h3>
+        <p>Ends in: <span id="countdown">23:59:59</span></p>
+        <div class="discount-section">
+            <p>Earn <strong>VePoints</strong> on every purchase! Redeem for discounts.</p>
+        </div>
+    </section>
+
+    <aside class="cart-summary">
+        <h3>Your Cart 🛒</h3>
+        <p>Items: 0</p>
+        <p>Total: 0.00</p>
+        <button class="checkout-button">Checkout</button>
+        <div class="delivery-schedule">
+            <label for="delivery-time">Schedule Delivery:</label>
+            <select id="delivery-time">
+                <option value="asap">ASAP (10 mins)</option>
+                <option value="1hour">1 Hour</option>
+                <option value="2hours">2 Hours</option>
+                <option value="custom">Custom Time</option>
+            </select>
+        </div>
+    </aside>
+
+   <section class="about-content">
+  <div class="fruit-blocks">
+
+    <div>
+      <div class="fruit-block" style="background-image: url('https://i.pinimg.com/736x/86/fd/06/86fd0698d430c13b96a65da24ad2903e.jpg');"></div>
+      <p class="fruit-label">Exotic Fruits</p>
+    </div>
+
+    <div>
+      <div class="fruit-block" style="background-image: url('https://i.pinimg.com/1200x/05/3e/d1/053ed1c2edd7dacaec96f255d98e5414.jpg');"></div>
+      <p class="fruit-label">Exotic Vegetables</p>
+    </div>
+
+    <div>
+      <div class="fruit-block" style="background-image: url('https://i.pinimg.com/1200x/0d/ac/be/0dacbe45fe7468f8fb6efcd8fb2e9009.jpg');"></div>
+      <p class="fruit-label">Fresh Fruits</p>
+    </div>
+
+    <div>
+      <div class="fruit-block" style="background-image: url('https://i.pinimg.com/736x/9f/62/bd/9f62bdfcd934b8093c3f615f76147788.jpg');"></div>
+      <p class="fruit-label">Summer Deals</p>
+    </div>
+
+  </div>
+</section>
+
+    <section id="vegetables" class="category-section">
+        <div class="category-header">
+            <h2>Vegetables 🌽</h2>
+            <div class="filter">
+                <label for="veggie-filter">Filter:</label>
+                <select id="veggie-filter">
+                    <option value="all">All</option>
+                    <option value="organic">Organic</option>
+                    <option value="local">Local</option>
+                </select>
+            </div>
+        </div>
+        <div class="product-grid">
+            <div class="product">
+                <img src="https://i.pinimg.com/736x/53/16/4e/53164e2996ce9e5fd6498fb74000862c.jpg" alt="Carrot">
+                <h3>Carrot</h3>
+                <p class="price">100.99/kg</p>
+                <div class="quantity">
+                    <label for="quantity_carrot">Qty:</label>
+                    <input type="number" id="quantity_carrot" value="1" min="1">
+                </div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://i.pinimg.com/736x/97/49/a0/9749a048f5dcd4843cb52f37fd897ccd.jpg" alt="Tomato">
+                <h3>Tomato</h3>
+                <p class="price">80.49/kg</p>
+                <div class="quantity">
+                    <label for="quantity_tomato">Qty:</label>
+                    <input type="number" id="quantity_tomato" value="1" min="1">
+                </div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://i.pinimg.com/1200x/56/81/4f/56814fa9a87e2a580d99f61c1e0c7401.jpg" alt="Broccoli">
+                <h3>Broccoli</h3>
+                <p class="price">200.49/kg</p>
+                <div class="quantity">
+                    <label for="quantity_broccoli">Qty:</label>
+                    <input type="number" id="quantity_broccoli" value="1" min="1">
+                </div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+             <div class="product">
+                <img src="https://i.pinimg.com/736x/6e/88/6d/6e886d170437b5825b35398327544f74.jpg" alt="Spinach">
+                <h3>Spinach</h3>
+                <p class="price">200.49/kg</p>
+                <div class="quantity">
+                    <label for="quantity_Spinach">Qty:</label>
+                    <input type="number" id="quantity_Spinach" value="1" min="1">
+                </div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="fruits" class="category-section">
+        <div class="category-header">
+            <h2>Fruits 🍎</h2>
+            <div class="filter">
+                <label for="fruit-filter">Filter:</label>
+                <select id="fruit-filter">
+                    <option value="all">All</option>
+                    <option value="organic">Organic</option>
+                    <option value="local">Local</option>
+                </select>
+            </div>
+        </div>
+        <div class="product-grid">
+            <div class="product">
+                <img src="https://i.pinimg.com/736x/f3/e2/d1/f3e2d1ebe387e842a6e7504929e2fd18.jpg" alt="Apple">
+                <h3>Apple</h3>
+                <p class="price">140.99/kg</p>
+                <div class="quantity">
+                    <label for="quantity_apple">Qty:</label>
+                    <input type="number" id="quantity_apple" value="1" min="1">
+                </div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://i.pinimg.com/1200x/79/c9/2a/79c92ab7a664fda3188761767e957d73.jpg" alt="Banana">
+                <h3>Banana</h3>
+                <p class="price">60.29/kg</p>
+                <div class="quantity">
+                    <label for="quantity_banana">Qty:</label>
+                    <input type="number" id="quantity_banana" value="1" min="1">
+                </div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://i.pinimg.com/1200x/76/e6/85/76e68521b0def637efd98da3c71bcce4.jpg" alt="Orange">
+                <h3>Orange</h3>
+                <p class="price">77.79/kg</p>
+                <div class="quantity">
+                    <label for="quantity_orange">Qty:</label>
+                    <input type="number" id="quantity_orange" value="1" min="1">
+                </div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://i.pinimg.com/736x/68/5f/4a/685f4ae5bd433f764928dded65219ae7.jpg" alt="Mango">
+                <h3>Mango</h3>
+                <p class="price">70.79/kg</p>
+                <div class="quantity">
+                    <label for="quantity_orange">Qty:</label>
+                    <input type="number" id="quantity_orange" value="1" min="1">
+                </div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Contact Us 📞</h2>
+        <p>Got questions? We're here to help!</p>
+        <p>Email: support@freshmart.com | Phone: +1-800-123-4567 </p>
+        <div class="chatbot">
+            <button id="chatbot-toggle">💬 Chat with Us</button>
+            <div id="chatbot-window" class="hidden">
+                <p>Welcome to FreshMart Support! How can we assist you today?</p>
+                <input type="text" id="chat-input" placeholder="Type your message...">
+                <button id="send-message">Send</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 FreshMart. Grown with love. 🌱</p>
+    </footer>
+</body>
+</html>
